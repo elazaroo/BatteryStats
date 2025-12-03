@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Estadísticas Batería</string>
+
+    <!-- Toolbar -->
+    <string name="app_title">Estadisticas Batería</string>
+    <string name="app_subtitle">Monitor de batería</string>
+
+    <!-- Battery Status -->
+    <string name="status_charging">Cargando</string>
+    <string name="status_discharging">Descargando</string>
+    <string name="status_full">Completa</string>
+    <string name="status_not_charging">No cargando</string>
+    <string name="status_unknown">Desconocido</string>
+
+    <!-- Battery Health -->
+    <string name="health_good">Buena</string>
+    <string name="health_overheat">Sobrecalentada</string>
+    <string name="health_dead">Muerta</string>
+    <string name="health_over_voltage">Sobrevoltaje</string>
+    <string name="health_cold">Fría</string>
+    <string name="health_unknown">Desconocida</string>
+
+    <!-- Plugged Type -->
+    <string name="plugged_ac">AC</string>
+    <string name="plugged_usb">USB</string>
+    <string name="plugged_wireless">Inalámbrico</string>
+    <string name="plugged_unplugged">Desconectado</string>
+
+    <!-- Technology -->
+    <string name="tech_unknown">Desconocida</string>
+
+    <!-- Sections -->
+    <string name="section_realtime_measurements">Mediciones en tiempo real</string>
+    <string name="section_battery_info">Información de la batería</string>
+    <string name="section_device_info">Información del dispositivo</string>
+
+    <!-- Measurements -->
+    <string name="measurement_voltage">Voltaje</string>
+    <string name="measurement_temperature">Temperatura</string>
+    <string name="measurement_current">Corriente</string>
+    <string name="measurement_power">Potencia</string>
+    <string name="measurement_charge_speed">Velocidad de Carga</string>
+    <string name="measurement_discharge_speed">Velocidad de Descarga</string>
+    <string name="measurement_energy">Energía</string>
+
+    <!-- Units -->
+    <string name="unit_volts">V</string>
+    <string name="unit_celsius">°C</string>
+    <string name="unit_milliamps">mA</string>
+    <string name="unit_watts">W</string>
+    <string name="unit_percent">%</string>
+    <string name="unit_percent_per_hour">%/h</string>
+    <string name="unit_watt_hours">Wh</string>
+
+    <!-- Info Cards -->
+    <string name="info_health">Salud</string>
+    <string name="info_technology">Tecnología</string>
+    <string name="info_connection">Conexión</string>
+    <string name="info_capacity">Capacidad</string>
+    <string name="info_max_capacity">Capacidad Máx.</string>
+    <string name="info_status">Estado</string>
+    <string name="info_battery_health">Salud de Batería</string>
+
+    <!-- Device Info -->
+    <string name="device_manufacturer">Fabricante</string>
+    <string name="device_manufacturer_subtitle">Marca del dispositivo</string>
+    <string name="device_model">Modelo</string>
+    <string name="device_model_subtitle">Modelo del dispositivo</string>
+    <string name="device_android">Android</string>
+    <string name="device_android_subtitle">Versión del SO</string>
+    <string name="device_sdk">SDK</string>
+    <string name="device_sdk_subtitle">Nivel de API</string>
+
+    <!-- Time Estimates -->
+    <string name="time_estimate_charging">Tiempo estimado de carga: %s</string>
+    <string name="time_estimate_remaining">Tiempo estimado restante: %s</string>
+    <string name="time_format" formatted="false">%dh %dmin</string>
+
+    <!-- Footer -->
+    <string name="footer_free_version">Battery Stats - Eneko Lazaro Alba</string>
+    <string name="footer_made_by">Hecho por Eneko Lazaro Alba</string>
+    <string name="footer_linkedin">linkedin.com/in/enekolazaroalba</string>
+
+    <!-- PDF Export -->
+    <string name="export_button">Generar Informe PDF</string>
+    <string name="export_success">Informe PDF generado correctamente</string>
+    <string name="export_error">Error al generar el informe PDF</string>
+    <string name="generating_pdf">Generando PDF...</string>
+</resources>

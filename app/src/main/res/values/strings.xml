@@ -1,0 +1,89 @@
+<resources>
+    <string name="app_name">Battery Stats</string>
+
+    <!-- Toolbar -->
+    <string name="app_title">Battery Stats</string>
+    <string name="app_subtitle">Battery monitor</string>
+
+    <!-- Battery Status -->
+    <string name="status_charging">Charging</string>
+    <string name="status_discharging">Discharging</string>
+    <string name="status_full">Full</string>
+    <string name="status_not_charging">Not charging</string>
+    <string name="status_unknown">Unknown</string>
+
+    <!-- Battery Health -->
+    <string name="health_good">Good</string>
+    <string name="health_overheat">Overheated</string>
+    <string name="health_dead">Dead</string>
+    <string name="health_over_voltage">Over voltage</string>
+    <string name="health_cold">Cold</string>
+    <string name="health_unknown">Unknown</string>
+
+    <!-- Plugged Type -->
+    <string name="plugged_ac">AC</string>
+    <string name="plugged_usb">USB</string>
+    <string name="plugged_wireless">Wireless</string>
+    <string name="plugged_unplugged">Unplugged</string>
+
+    <!-- Technology -->
+    <string name="tech_unknown">Unknown</string>
+
+    <!-- Sections -->
+    <string name="section_realtime_measurements">Real-time measurements</string>
+    <string name="section_battery_info">Battery information</string>
+    <string name="section_device_info">Device information</string>
+
+    <!-- Measurements -->
+    <string name="measurement_voltage">Voltage</string>
+    <string name="measurement_temperature">Temperature</string>
+    <string name="measurement_current">Current</string>
+    <string name="measurement_power">Power</string>
+    <string name="measurement_charge_speed">Charge Speed</string>
+    <string name="measurement_discharge_speed">Discharge Speed</string>
+    <string name="measurement_energy">Energy</string>
+
+    <!-- Units -->
+    <string name="unit_volts">V</string>
+    <string name="unit_celsius">°C</string>
+    <string name="unit_milliamps">mA</string>
+    <string name="unit_watts">W</string>
+    <string name="unit_percent">%</string>
+    <string name="unit_percent_per_hour">%/h</string>
+    <string name="unit_watt_hours">Wh</string>
+
+    <!-- Info Cards -->
+    <string name="info_health">Health</string>
+    <string name="info_technology">Technology</string>
+    <string name="info_connection">Connection</string>
+    <string name="info_capacity">Capacity</string>
+    <string name="info_max_capacity">Max Capacity</string>
+    <string name="info_status">Status</string>
+    <string name="info_battery_health">Battery Health</string>
+
+    <!-- Device Info -->
+    <string name="device_manufacturer">Manufacturer</string>
+    <string name="device_manufacturer_subtitle">Device brand</string>
+    <string name="device_model">Model</string>
+    <string name="device_model_subtitle">Device model</string>
+    <string name="device_android">Android</string>
+    <string name="device_android_subtitle">OS version</string>
+    <string name="device_sdk">SDK</string>
+    <string name="device_sdk_subtitle">API level</string>
+
+    <!-- Time Estimates -->
+    <string name="time_estimate_charging">Estimated charging time: %s</string>
+    <string name="time_estimate_remaining">Estimated remaining time: %s</string>
+    <string name="time_format" formatted="false">%dh %dmin</string>
+
+    <!-- Footer -->
+    <string name="footer_free_version">Battery Stats - Eneko Lazaro Alba</string>
+    <string name="footer_made_by">Made by Eneko Lazaro Alba</string>
+    <string name="footer_linkedin">linkedin.com/in/enekolazaroalba</string>
+
+    <!-- PDF Export -->
+    <string name="export_button">Generate PDF Report</string>
+    <string name="export_success">PDF report generated successfully</string>
+    <string name="export_error">Error generating PDF report</string>
+    <string name="generating_pdf">Generating PDF...</string>
+</resources>

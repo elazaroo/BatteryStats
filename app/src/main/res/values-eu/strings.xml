@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bateria Estatistikak</string>
+
+    <!-- Toolbar -->
+    <string name="app_title">Bateria Estatistikak</string>
+    <string name="app_subtitle">Bateria monitorea</string>
+
+    <!-- Battery Status -->
+    <string name="status_charging">Kargatzen</string>
+    <string name="status_discharging">Deskargatzen</string>
+    <string name="status_full">Beteta</string>
+    <string name="status_not_charging">Ez dago kargatzen</string>
+    <string name="status_unknown">Ezezaguna</string>
+
+    <!-- Battery Health -->
+    <string name="health_good">Ona</string>
+    <string name="health_overheat">Gainberotuta</string>
+    <string name="health_dead">Hilda</string>
+    <string name="health_over_voltage">Tentsio gehiegizkoa</string>
+    <string name="health_cold">Hotza</string>
+    <string name="health_unknown">Ezezaguna</string>
+
+    <!-- Plugged Type -->
+    <string name="plugged_ac">AC</string>
+    <string name="plugged_usb">USB</string>
+    <string name="plugged_wireless">Hari gabea</string>
+    <string name="plugged_unplugged">Deskonektatuta</string>
+
+    <!-- Technology -->
+    <string name="tech_unknown">Ezezaguna</string>
+
+    <!-- Sections -->
+    <string name="section_realtime_measurements">Denbora errealeko neurketa</string>
+    <string name="section_battery_info">Bateriaren informazioa</string>
+    <string name="section_device_info">Gailuaren informazioa</string>
+
+    <!-- Measurements -->
+    <string name="measurement_voltage">Tentsioa</string>
+    <string name="measurement_temperature">Tenperatura</string>
+    <string name="measurement_current">Korrontea</string>
+    <string name="measurement_power">Potentzia</string>
+    <string name="measurement_charge_speed">Karga Abiadura</string>
+    <string name="measurement_discharge_speed">Deskarga Abiadura</string>
+    <string name="measurement_energy">Energia</string>
+
+    <!-- Units -->
+    <string name="unit_volts">V</string>
+    <string name="unit_celsius">°C</string>
+    <string name="unit_milliamps">mA</string>
+    <string name="unit_watts">W</string>
+    <string name="unit_percent">%</string>
+    <string name="unit_percent_per_hour">%/h</string>
+    <string name="unit_watt_hours">Wh</string>
+
+    <!-- Info Cards -->
+    <string name="info_health">Osasuna</string>
+    <string name="info_technology">Teknologia</string>
+    <string name="info_connection">Konexioa</string>
+    <string name="info_capacity">Edukiera</string>
+    <string name="info_max_capacity">Gehienezko Ed.</string>
+    <string name="info_status">Egoera</string>
+    <string name="info_battery_health">Bateriaren Osasuna</string>
+
+    <!-- Device Info -->
+    <string name="device_manufacturer">Fabrikatzailea</string>
+    <string name="device_manufacturer_subtitle">Gailuaren marka</string>
+    <string name="device_model">Modeloa</string>
+    <string name="device_model_subtitle">Gailuaren modeloa</string>
+    <string name="device_android">Android</string>
+    <string name="device_android_subtitle">SE bertsioa</string>
+    <string name="device_sdk">SDK</string>
+    <string name="device_sdk_subtitle">API maila</string>
+
+    <!-- Time Estimates -->
+    <string name="time_estimate_charging">Kargaren denbora estimatua: %s</string>
+    <string name="time_estimate_remaining">Geratzen den denbora estimatua: %s</string>
+    <string name="time_format" formatted="false">%dh %dmin</string>
+
+    <!-- Footer -->
+    <string name="footer_free_version">Battery Stats - Eneko Lazaro Alba</string>
+    <string name="footer_made_by">Egilea: Eneko Lazaro Alba</string>
+    <string name="footer_linkedin">linkedin.com/in/enekolazaroalba</string>
+
+    <!-- PDF Export -->
+    <string name="export_button">PDF Txostena Sortu</string>
+    <string name="export_success">PDF txostena ondo sortu da</string>
+    <string name="export_error">Errorea PDF txostena sortzean</string>
+    <string name="generating_pdf">PDFa sortzen...</string>
+</resources>
